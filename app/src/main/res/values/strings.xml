@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Απινιδωτές Σάμου</string>
+    <string name="training_notice">ΕΚΠΑΙΔΕΥΤΙΚΟ ΠΑΡΑΔΕΙΓΜΑ · ΥΠΟΘΕΤΙΚΑ ΔΕΔΟΜΕΝΑ</string>
+    <string name="training_details">Η καταχώριση είναι υποθετική και δεν περιγράφει πραγματική θέση απινιδωτή.</string>
+    <string name="area_all">Όλες οι περιοχές</string>
+    <string name="area_vathy">Βαθύ</string>
+    <string name="area_karlovasi">Καρλόβασι</string>
+    <string name="area_pythagoreio">Πυθαγόρειο</string>
+    <string name="area_marathokampos">Μαραθόκαμπος</string>
+    <string name="show_points">Εμφάνιση</string>
+    <string name="details">Λεπτομέρειες</string>
+    <string name="details_title">Στοιχεία καταχώρισης</string>
+    <string name="back">Επιστροφή</string>
+    <string name="point_count">Καταχωρίσεις: %1$d</string>
+    <string name="empty_results">Δεν υπάρχουν καταχωρίσεις για την επιλεγμένη περιοχή.</string>
+    <string name="map_not_configured">Ο χάρτης χρειάζεται Google Maps API key. Η λίστα και οι λεπτομέρειες λειτουργούν κανονικά.</string>
+    <string name="map_loading">Φόρτωση χάρτη…</string>
+    <string name="field_id">Κωδικός εγγράφου</string>
+    <string name="field_name">Ονομασία</string>
+    <string name="field_area">Περιοχή</string>
+    <string name="field_address">Διεύθυνση / περιγραφή θέσης</string>
+    <string name="field_access">Οδηγίες πρόσβασης</string>
+    <string name="field_latitude">Γεωγραφικό πλάτος</string>
+    <string name="field_longitude">Γεωγραφικό μήκος</string>
+    <string name="error_invalid">Το έγγραφο έχει ελλιπή ή μη έγκυρα πεδία. Ελέγξτε το μοντέλο δεδομένων.</string>
+    <string name="error_other">Η ανάκτηση απέτυχε. Ελέγξτε τη ρύθμιση Firebase και δοκιμάστε ξανά.</string>
+    <string name="point_deleted">Η καταχώριση δεν υπάρχει πλέον.</string>
+    <string name="firebase_setup_title">Σύνδεση με Firebase</string>
+    <string name="firebase_setup_body">Προσθέστε το google-services.json της εφαρμογής gr.edu.samosaed στον φάκελο app/. Στη συνέχεια κάντε Gradle Sync και νέο Run. Οι πλήρεις οδηγίες βρίσκονται στον οδηγό διδάσκοντα.</string>
+    <string name="notifications">Ειδοποιήσεις</string>
+    <string name="allow_notifications">Να επιτρέπονται ειδοποιήσεις</string>
+    <string name="copy_token">Αντιγραφή FCM token</string>
+    <string name="close">Κλείσιμο</string>
+    <string name="token_error">Δεν ανακτήθηκε το token. Ελέγξτε τη σύνδεση, τη ρύθμιση Firebase και τα Google Play services.</string>
+    <string name="channel_name">Νέες καταχωρίσεις απινιδωτών</string>
+    <string name="area_unknown">Άγνωστη περιοχή</string>
+    <string name="notifications_system_settings">Ελέγξτε ότι οι ειδοποιήσεις είναι ενεργές στις ρυθμίσεις Android.</string>
+    <string name="token_copied">Το FCM token αντιγράφηκε. Επικολλήστε το στο Firebase Console.</string>
+    <string name="simple_notifications_help">Επιτρέψτε τις ειδοποιήσεις και αντιγράψτε το FCM token για τη δοκιμαστική αποστολή. Πριν στείλετε το μήνυμα, πατήστε Home.</string>
+</resources>

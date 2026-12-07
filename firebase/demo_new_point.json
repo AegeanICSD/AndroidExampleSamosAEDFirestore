@@ -1,0 +1,10 @@
+{
+  "DEMO-K3": {
+    "name": "Demo AED K3",
+    "area": "KARLOVASI",
+    "address": "Training location K3",
+    "accessInfo": "Fictional record for the workshop",
+    "latitude": 37.791,
+    "longitude": 26.706
+  }
+}

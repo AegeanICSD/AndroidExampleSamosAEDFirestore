@@ -1,0 +1,42 @@
+{
+  "DEMO-V1": {
+    "name": "Demo AED V1",
+    "area": "VATHY",
+    "address": "Training location V1",
+    "accessInfo": "Fictional record for the workshop",
+    "latitude": 37.7551,
+    "longitude": 26.9772
+  },
+  "DEMO-V2": {
+    "name": "Demo AED V2",
+    "area": "VATHY",
+    "address": "Training location V2",
+    "accessInfo": "Fictional record for the workshop",
+    "latitude": 37.7508,
+    "longitude": 26.9835
+  },
+  "DEMO-K1": {
+    "name": "Demo AED K1",
+    "area": "KARLOVASI",
+    "address": "Training location K1",
+    "accessInfo": "Fictional record for the workshop",
+    "latitude": 37.7923,
+    "longitude": 26.7045
+  },
+  "DEMO-K2": {
+    "name": "Demo AED K2",
+    "area": "KARLOVASI",
+    "address": "Training location K2",
+    "accessInfo": "Fictional record for the workshop",
+    "latitude": 37.7887,
+    "longitude": 26.6992
+  },
+  "DEMO-P1": {
+    "name": "Demo AED P1",
+    "area": "PYTHAGOREIO",
+    "address": "Training location P1",
+    "accessInfo": "Fictional record for the workshop",
+    "latitude": 37.6907,
+    "longitude": 26.9432
+  }
+}
